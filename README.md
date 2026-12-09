@@ -1,26 +1,53 @@
-# Cinema Management System
+# CineFlex Cinema Management System
 
-A console-based cinema management project written in Python. It brings customer ticket booking together with role-based workflows for ticketing clerks, cinema managers, and technicians.
+A Python console application for cinema operations, built as a university group project. It brings customer ticket booking together with staff workflows for cinema management and equipment support.
 
 ## Features
 
-- Customer registration, sign-in, and account updates
-- Movie showtime and seat selection with ticket pricing and discounts
-- Booking and receipt records
-- Staff workflows for cinema management and equipment readiness/maintenance
+- Customer registration and sign-in
+- Browse movies and showtimes
+- Choose seats and create ticket bookings
+- Apply discount rules and record payments
+- Staff menus for ticketing, cinema management, and technician issue tracking
+- Flat-file persistence using CSV-like text files
 
 ## Run locally
 
-1. Install Python 3.
-2. Clone this repository and open a terminal in the project directory.
-3. Run:
+Requires Python 3. No third-party packages are required.
 
-   ```bash
-   python Main.py
-   ```
+```powershell
+python Main.py
+```
 
-The program reads and updates the `.txt` files in the project directory. Keep a backup if you want to restore the original demo data after trying the workflows.
+Run the command from the repository folder because the application reads and writes its `.txt` data files relative to the current working directory.
 
-## Demo data and limitations
+## Demo accounts
 
-The bundled staff and customer records are fictional demo data. The application stores passwords in plain text and uses local text files for persistence; it is a coursework prototype and is not suitable for real accounts or production use.
+The included data files contain synthetic demo records. For example:
+
+- Customer: `demo_customer` / `demo123`
+- Ticketing clerk: `Demo Clerk` / `demo123`
+- Cinema manager: `Demo Manager` / `demo123`
+- Technician: `Demo Technician` / `demo123`
+
+These credentials are for local demonstration only. The application stores passwords in plaintext and is not suitable for real accounts or deployment.
+
+## Project structure
+
+| File | Purpose |
+| --- | --- |
+| `Main.py` | Application entry point and role routing |
+| `Main_menu.py` | Role selection, authentication, and initial menus |
+| `customer.py` | Customer registration and booking flows |
+| `ticket.py` | Ticketing clerk workflows |
+| `CinemaM.py` | Cinema manager workflows |
+| `Technician.py` | Equipment and maintenance issue workflows |
+| `*.txt` | Demo records and local application data |
+
+## Technical notes
+
+This project demonstrates procedural Python, modular program structure, console interaction, file I/O, validation loops, and role-based menus. Data is stored in plain text files, so the project is intended as a learning/demo application rather than a production booking service.
+
+## Project origin
+
+Prepared as a portfolio presentation of the CT108-3-1 PYP Group 61 coursework. The application files are retained as the group project source; demo personal data and credentials have been replaced for safe sharing.
