@@ -1,0 +1,2 @@
+Hall 3,Speaker,Huh,Under Maintenance,2025-10-01
+Hall 1,Speaker,duno,Pending,2025-10-01

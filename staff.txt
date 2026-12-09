@@ -1,0 +1,9 @@
+ticketing clerk,Demo Clerk One,DEMO-CLERK-01,clerk01@example.test,0000000000
+ticketing clerk,Demo Clerk Two,DEMO-CLERK-02,clerk02@example.test,0000000000
+ticketing clerk,Demo Clerk Three,DEMO-CLERK-03,clerk03@example.test,0000000000
+cinema manager,Demo Manager One,DEMO-MANAGER-01,manager01@example.test,0000000000
+cinema manager,Demo Manager Two,DEMO-MANAGER-02,manager02@example.test,0000000000
+cinema manager,Demo Manager Three,DEMO-MANAGER-03,manager03@example.test,0000000000
+technician,Demo Technician One,DEMO-TECH-01,technician01@example.test,0000000000
+technician,Demo Technician Two,DEMO-TECH-02,technician02@example.test,0000000000
+technician,Demo Technician Three,DEMO-TECH-03,technician03@example.test,0000000000

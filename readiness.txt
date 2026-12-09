@@ -1,0 +1,4 @@
+ST01,Speaker,Ready
+ST01,Projector,Ready
+ST02,Speaker,Not Ready
+ST02,Projector,Not Ready

@@ -1,0 +1,4 @@
+1,Student,RM 15
+2,Adult,RM 25
+3,Senior,RM 10
+4,OKU,RM 10

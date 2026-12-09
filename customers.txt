@@ -1,0 +1,5 @@
+demo_customer_01,demo-pass-01,customer01@example.test,0000000000
+demo_customer_02,demo-pass-02,customer02@example.test,0000000000
+demo_customer_03,demo-pass-03,customer03@example.test,0000000000
+demo_customer_04,demo-pass-04,customer04@example.test,0000000000
+demo_customer_05,demo-pass-05,customer05@example.test,0000000000

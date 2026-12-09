@@ -1,0 +1,20 @@
+Hall 5,Speaker,No Sound,Pending,2025-09-30
+Hall 5,Speaker,No Sound,Under Maintenance,2025-09-30
+Hall 5,Speaker,No Sound,Resolved,2025-09-30
+Hall 8,Speaker,No Sound,Pending,2025-09-28
+Hall 8,Speaker,No Sound,Under Maintenance,2025-09-29
+Hall 8,Speaker,No Sound,Resolved,2025-09-30
+Hall 1,Speaker,?,Pending,2025-10-01
+Hall 3,HO,?,Pending,2025-10-01
+Hall 3,HO,?,Under Maintenance,2025-10-02
+Hall 3,HO,?,Resolved,2025-10-02
+Hall 1,Speaker,?,Resolved,2025-10-01
+Hall 1,Speaker,huh,Pending,2025-10-01
+Hall 1,Speaker,huh,Under Maintenance,2025-10-01
+Hall 1,Speaker,huh,Resolved,2025-10-01
+Hall 1,Projector,Cant On,Resolved,2025-10-01
+Hall 1,Speaker,duno,Pending,2025-10-01
+Hall 2,Speaker,huh,Pending,2025-10-01
+Hall 3,giao,dunno,Pending,2025-10-01
+Hall 3,Speaker,Huh,Under Maintenance,2025-10-01
+Hall 2,Speaker,huh,Resolved,2025-10-03

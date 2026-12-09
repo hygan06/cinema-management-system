@@ -1,0 +1,4 @@
+B3,demo_customer_01,ST01,A1
+B4,demo_customer_01,ST01,A4
+B4,Walk-In-Customer,ST03,A1
+B4,demo_customer_01,ST02,A1
